@@ -1,0 +1,18 @@
+{
+  "display": {
+    "model": "st7788",
+    "width": 240,
+    "height": 240,
+    "rotation": 0,
+    "invert": true,
+    "color_depth": 16,
+    "spi": {
+      "sck": 36,
+      "mosi": 35,
+      "cs": 6,
+      "dc": 7,
+      "rst": 5,
+      "mhz": 60
+    }
+  }
+}
